@@ -1,8 +1,11 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rashiedomar/rashiedomar/main/cover.jpeg" alt="Banner" width="100%"/>
+<img src="YOUR_BANNER_IMAGE_URL_HERE" alt="Banner" width="100%"/>
+
 <br><br>
-## AI & Computer Vision Engine
+
+## AI & Computer Vision Engineer
+
 <br>
 
 ### 🌐 **[Explore My Work →](https://rashiedomar.github.io/)**
