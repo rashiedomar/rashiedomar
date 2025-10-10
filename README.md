@@ -3,8 +3,8 @@
 <img src="https://raw.githubusercontent.com/rashiedomar/rashiedomar/main/cover.jpeg" alt="Banner" width="100%"/>
 
 <br><br>
-
-## AI & Computer Vision Engineer
+## AI & Computer Vision 
+Engineer
 
 <br>
 
