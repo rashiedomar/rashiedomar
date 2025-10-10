@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rashiedomar/rashiedomar/main/banner.png" alt="Banner" width="100%"/>
+<img src="https://raw.githubusercontent.com/rashiedomar/rashiedomar/main/cover.jpeg" alt="Banner" width="100%"/>
 
 <br><br>
 
