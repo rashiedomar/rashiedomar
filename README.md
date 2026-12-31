@@ -40,16 +40,16 @@ Co-Founder and CTO · [Website](https://ogaallabs.com/) · [Try the speech demo]
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/Ogaal-Labs/Ogaal-ASR"><img src="assets/ogaal-asr.svg" alt="A sound wave turning into the Somali word for speech" width="100%"></a>
+      <a href="https://github.com/Ogaal-Labs/Ogaal-ASR"><img src="assets/ogaal-asr.webp" alt="Ogaal-ASR: a Somali voice note turned into text" width="100%"></a>
       <p><b><a href="https://github.com/Ogaal-Labs/Ogaal-ASR">Ogaal-ASR</a></b><br>Somali speech to text</p>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/Ogaal-Labs/Ogaal-CTC"><img src="assets/ogaal-ctc.svg" alt="Letter predictions merging into the word soomaali" width="100%"></a>
+      <a href="https://github.com/Ogaal-Labs/Ogaal-CTC"><img src="assets/ogaal-ctc.webp" alt="Ogaal CTC system architecture diagram" width="100%"></a>
       <p><b><a href="https://github.com/Ogaal-Labs/Ogaal-CTC">Ogaal-CTC</a></b><br>A compact model that runs locally</p>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/Ogaal-Labs/somali_dictionary_lexicon"><img src="assets/ogaal-lexicon.svg" alt="A Somali dictionary entry for the word ogaal" width="100%"></a>
-      <p><b><a href="https://github.com/Ogaal-Labs/somali_dictionary_lexicon">Qaamuuska lexicon</a></b><br>A Somali dictionary machines can read</p>
+      <a href="https://github.com/Ogaal-Labs/somali_dictionary_lexicon"><img src="assets/qaamuuska.webp" alt="An orange dictionary with a bookmark" width="100%"></a>
+      <p><b><a href="https://github.com/Ogaal-Labs/somali_dictionary_lexicon">Qaamuuska-NLP</a></b><br>A Somali dictionary machines can read</p>
     </td>
   </tr>
 </table>
