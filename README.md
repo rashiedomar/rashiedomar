@@ -1,13 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Abdirashid Omar" width="100%">
-</picture>
+<img src="cover.jpeg" alt="Abdirashid Omar" width="100%">
 
-I build computer vision models for satellite and aerial images, and I co-founded [Ogaal Labs](https://ogaallabs.com/), where we build AI for the Somali language.
+A model writes its own exam and scores 98%. What has it learned? If you know, [tell me](mailto:rashiidmatan@gmail.com).
 
-My research asks how a model can separate what really happened on the ground from how it was observed.
-
-[Website](https://rashiedomar.github.io) · [Publications](https://rashiedomar.github.io/publications/) · [Ogaal Labs](https://github.com/Ogaal-Labs) · [LinkedIn](https://www.linkedin.com/in/abdulrashiid-o-matan) · [Email](mailto:rashiidmatan@gmail.com)
+[Website](https://rashiedomar.github.io) · [Publications](https://rashiedomar.github.io/publications/) · [Ogaal Labs](https://github.com/Ogaal-Labs) · [LinkedIn](https://www.linkedin.com/in/abdulrashiid-o-matan)
 
 <br>
 
@@ -40,13 +35,24 @@ My research asks how a model can separate what really happened on the ground fro
 
 ## Ogaal Labs
 
-<a href="https://ogaallabs.com/"><img src="https://github.com/Ogaal-Labs.png?size=200" alt="Ogaal Labs" width="96" align="right"></a>
+Co-Founder and CTO · [Website](https://ogaallabs.com/) · [Try the speech demo](https://ogaal-asr.ogaaldata.com/)
 
-A Somali AI research lab building datasets, speech models and tools for the Somali language. I'm its Co-Founder and CTO.
-
-- **[Ogaal-ASR](https://github.com/Ogaal-Labs/Ogaal-ASR)** turns Somali speech into text. It is fine-tuned from Whisper large-v3 on about 72 hours of speech. [Try the demo](https://ogaal-asr.ogaaldata.com/)
-- **[Ogaal-CTC](https://github.com/Ogaal-Labs/Ogaal-CTC)** is a compact speech model that runs locally, with a 21.1% word error rate on the test set.
-- **[Qaamuuska lexicon](https://github.com/Ogaal-Labs/somali_dictionary_lexicon)** is a machine-readable Somali dictionary with 46,314 entries.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Ogaal-Labs/Ogaal-ASR"><img src="assets/ogaal-asr.svg" alt="A sound wave turning into the Somali word for speech" width="100%"></a>
+      <p><b><a href="https://github.com/Ogaal-Labs/Ogaal-ASR">Ogaal-ASR</a></b><br>Somali speech to text</p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Ogaal-Labs/Ogaal-CTC"><img src="assets/ogaal-ctc.svg" alt="Letter predictions merging into the word soomaali" width="100%"></a>
+      <p><b><a href="https://github.com/Ogaal-Labs/Ogaal-CTC">Ogaal-CTC</a></b><br>A compact model that runs locally</p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Ogaal-Labs/somali_dictionary_lexicon"><img src="assets/ogaal-lexicon.svg" alt="A Somali dictionary entry for the word ogaal" width="100%"></a>
+      <p><b><a href="https://github.com/Ogaal-Labs/somali_dictionary_lexicon">Qaamuuska lexicon</a></b><br>A Somali dictionary machines can read</p>
+    </td>
+  </tr>
+</table>
 
 <br>
 
